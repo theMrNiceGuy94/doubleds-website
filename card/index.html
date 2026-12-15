@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Book diagnostics | Double D's Automotive</title>
+<meta http-equiv="refresh" content="1; url=https://app.doubledsautomotive.co.uk/book?src=card&amp;utm_source=card&amp;utm_medium=print">
+<script>
+// Printed QR code: card (standard).
+// Remembers where the visitor came from for 90 days (first scan wins) across all
+// doubledsautomotive.co.uk sites, so a booking made later can still be credited.
+(function () {
+  var src = "card";
+  try {
+    if (!/(?:^|; )dd_src=/.test(document.cookie)) {
+      document.cookie = "dd_src=" + src + "|" + new Date().toISOString().slice(0, 10) +
+        "; domain=.doubledsautomotive.co.uk; path=/; max-age=7776000; SameSite=Lax; Secure";
+    }
+  } catch (e) {}
+  location.replace("https://app.doubledsautomotive.co.uk/book?src=card&utm_source=card&utm_medium=print");
+})();
+</script>
+</head>
+<body style="background:#0B0B0C;color:#fff;font-family:system-ui,sans-serif;text-align:center;padding:60px 20px">
+<p>Taking you to the booking page…</p>
+<p><a style="color:#fff" href="https://app.doubledsautomotive.co.uk/book?src=card&amp;utm_source=card&amp;utm_medium=print">Tap here if nothing happens</a></p>
+</body>
+</html>
